@@ -4,7 +4,7 @@ import { HeroCtas } from "./hero-ctas";
 import { FadeIn, ScaleUnblur } from "@/components/ui/motion-primitives";
 import { PortraitMorph } from "./portrait-morph";
 
-const PORTRAIT_SRC = "/portfolio/hiran_geeth_bnw.jpeg";
+const PORTRAIT_SRC = "/portfolio/hiran_geeth_bnw.jpeg" ;
 const PORTRAIT_HOVER_SRC = "/portfolio/hiran_geeth.jpeg";
 
 export function Hero(): ReactNode {
